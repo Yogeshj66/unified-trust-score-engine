@@ -1,0 +1,8 @@
+flask==3.0.3
+scikit-learn==1.5.0
+pandas==2.2.2
+numpy==1.26.4
+scapy==2.5.0
+pyudev==0.24.1
+bleak==0.22.2
+shap==0.45.1

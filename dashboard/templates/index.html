@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Unified Trust Score Engine</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Unified Device &amp; Network Trust Score</h1>
+    <p class="subtitle">Live fused trust score across Wi-Fi, USB, and Bluetooth</p>
+
+    <div class="score-card" id="score-card">
+      <div class="score-number" id="score-number">--</div>
+      <div class="score-status" id="score-status">Loading...</div>
+    </div>
+
+    <div class="modules-grid" id="modules-grid">
+      <!-- module cards injected by JS -->
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
